@@ -132,7 +132,7 @@ Agentic RAG Document Analyzer/
 
 ### 1. Clone & Enter Project
 ```bash
-git clone <repo-url>
+git clone https://github.com/Raghuram-r3/Agentic-RAG-Document-Analyzer.git
 cd "Agentic RAG Document Analyzer"
 ```
 
