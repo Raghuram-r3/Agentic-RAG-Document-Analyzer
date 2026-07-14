@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Streamlit config/secrets
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Application data & local stores (do not commit uploaded docs or local database files)
+data/uploads/*
+!data/uploads/.gitkeep
+data/vectorstore/*
+!data/vectorstore/.gitkeep
+data/graphs/*
+!data/graphs/.gitkeep

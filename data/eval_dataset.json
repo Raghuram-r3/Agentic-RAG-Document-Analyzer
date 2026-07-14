@@ -1,0 +1,42 @@
+[
+    {
+        "question": "What is the main purpose of this document?",
+        "answer": "PLACEHOLDER — replace with your LLM-generated answer",
+        "contexts": [
+            "PLACEHOLDER — replace with retrieved chunks used to generate the answer"
+        ],
+        "ground_truth": "PLACEHOLDER — replace with the correct reference answer"
+    },
+    {
+        "question": "Who are the key stakeholders mentioned?",
+        "answer": "PLACEHOLDER",
+        "contexts": [
+            "PLACEHOLDER"
+        ],
+        "ground_truth": "PLACEHOLDER"
+    },
+    {
+        "question": "What are the primary risk factors identified?",
+        "answer": "PLACEHOLDER",
+        "contexts": [
+            "PLACEHOLDER"
+        ],
+        "ground_truth": "PLACEHOLDER"
+    },
+    {
+        "question": "What compliance requirements are outlined?",
+        "answer": "PLACEHOLDER",
+        "contexts": [
+            "PLACEHOLDER"
+        ],
+        "ground_truth": "PLACEHOLDER"
+    },
+    {
+        "question": "Summarise the key financial figures mentioned.",
+        "answer": "PLACEHOLDER",
+        "contexts": [
+            "PLACEHOLDER"
+        ],
+        "ground_truth": "PLACEHOLDER"
+    }
+]
