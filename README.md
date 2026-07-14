@@ -1,10 +1,10 @@
-# 🧠 Agentic RAG Document Analyzer
+#  Agentic RAG Document Analyzer
 
 > **Multi-agent, multimodal Retrieval-Augmented Generation system for intelligent document analysis, Q&A, comparison, and compliance auditing.**
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 The **Agentic RAG Document Analyzer** is a production-grade AI system that ingests complex documents (PDFs, Word, etc.) and answers multi-hop queries using a team of collaborating AI agents. It combines **semantic + keyword + graph-based retrieval**, **vision-language models** for charts/tables, and **ethical bias auditing** — all served through a real-time **Streamlit + Docker** dashboard.
 
@@ -17,7 +17,7 @@ The **Agentic RAG Document Analyzer** is a production-grade AI system that inges
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -46,7 +46,7 @@ The **Agentic RAG Document Analyzer** is a production-grade AI system that inges
 
 ---
 
-## 🤖 Agents
+##  Agents
 
 | Agent | Role |
 |---|---|
@@ -57,7 +57,7 @@ The **Agentic RAG Document Analyzer** is a production-grade AI system that inges
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -76,7 +76,7 @@ The **Agentic RAG Document Analyzer** is a production-grade AI system that inges
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Agentic RAG Document Analyzer/
@@ -165,7 +165,7 @@ docker-compose up --build
 
 ---
 
-## 🔑 Environment Variables (`.env`)
+##  Environment Variables (`.env`)
 
 ```env
 OPENAI_API_KEY=sk-...
@@ -180,7 +180,7 @@ QWEN_MODEL_PATH=Qwen/Qwen2.5-VL-7B-Instruct
 
 ---
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
 - **Upload & Ingest**: Drag-and-drop PDF/DOCX upload with chunking progress
 - **Query Interface**: Multi-hop Q&A with source citations and confidence scores
@@ -190,7 +190,7 @@ QWEN_MODEL_PATH=Qwen/Qwen2.5-VL-7B-Instruct
 
 ---
 
-## 🧪 Evaluation
+##  Evaluation
 
 Run RAGAS evaluation against a labelled question set:
 
@@ -202,7 +202,7 @@ Metrics reported: **Faithfulness**, **Answer Relevancy**, **Context Recall**, **
 
 ---
 
-## 🐳 Docker
+##  Docker
 
 ```yaml
 # docker-compose.yml (simplified)
@@ -223,7 +223,7 @@ services:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repo
 2. Create a feature branch: `git checkout -b feature/my-feature`
